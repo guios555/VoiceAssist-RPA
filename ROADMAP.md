@@ -12,11 +12,11 @@ Este documento acompanha as etapas de desenvolvimento do assistente, desde a cap
 ## Etapa 1: Captura de Áudio
 Objetivo: garantir a entrada de áudio estável e validada no ambiente de desenvolvimento.
 
-- [ ] Resolver a instalação do **PyAudio**
-  - [ ] Identificar o microfone disponível no sistema
-  - [ ] Capturar áudio em tempo real
-  - [ ] Gravar um pequeno arquivo `WAV`
-  - [ ] Reproduzir e validar a gravação
+- [x] Resolver a instalação do **PyAudio**
+  - [x] Identificar o microfone disponível no sistema
+  - [x] Capturar áudio em tempo real
+  - [x] Gravar um pequeno arquivo `WAV`
+  - [x] Reproduzir e validar a gravação
 
 ## Etapa 2: Reconhecimento de Voz (STT)
 Objetivo: converter a fala capturada em texto com boa precisão.
